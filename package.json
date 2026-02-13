@@ -1,0 +1,17 @@
+{
+  "name": "codex-site-nvigater",
+  "version": "1.0.0",
+  "description": "CLI web scraper with interactive navigation",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "site-nav": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/run.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
